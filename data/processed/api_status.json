@@ -1,11 +1,11 @@
 {
-  "api_last_attempt": "2026-12-05T03:22:40Z",
-  "api_ok": false,
-  "api_last_success": "2026-12-04T10:52:11Z",
+  "api_last_attempt": "2026-12-06T02:52:11Z",
+  "api_ok": true,
+  "api_last_success": "2026-12-06T02:52:11Z",
   "api_rows_by_source": {
-    "VIIRS_NOAA20_NRT": 65,
+    "VIIRS_NOAA20_NRT": 52,
     "VIIRS_SNPP_NRT": 0,
-    "MODIS_NRT": 0
+    "MODIS_NRT": 1
   },
-  "api_error": "connection error"
+  "api_error": null
 }
