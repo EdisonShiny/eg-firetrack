@@ -118,7 +118,7 @@ Whole Borneo,,2026,8,18240,68213,78447,12.4
 Whole Borneo,,2026,9,23373,78067,88948,10.9
 Whole Borneo,,2026,10,15061,66007,72545,9.1
 Whole Borneo,,2026,11,1290,4599,5528,8.9
-Whole Borneo,,2026,12,28,502,528,8.2
+Whole Borneo,,2026,12,55,564,610,8.1
 Sarawak,,2017,1,28,92,108,12.9
 Sarawak,,2017,2,22,41,55,12.0
 Sarawak,,2017,3,16,21,36,11.5
@@ -238,7 +238,7 @@ Sarawak,,2026,8,152,1114,1222,12.7
 Sarawak,,2026,9,65,351,408,9.5
 Sarawak,,2026,10,23,140,158,9.9
 Sarawak,,2026,11,13,28,41,23.7
-Sarawak,,2026,12,0,19,19,7.2
+Sarawak,,2026,12,0,21,21,7.5
 Sabah,,2017,1,5,28,30,3.6
 Sabah,,2017,2,9,50,53,5.2
 Sabah,,2017,3,5,53,58,5.2
@@ -355,10 +355,10 @@ Sabah,,2026,5,17,142,157,6.3
 Sabah,,2026,6,10,135,144,6.1
 Sabah,,2026,7,6,81,85,6.7
 Sabah,,2026,8,33,283,313,8.3
-Sabah,,2026,9,13,143,154,7.0
+Sabah,,2026,9,13,144,155,7.0
 Sabah,,2026,10,2,88,90,8.5
 Sabah,,2026,11,1,25,25,4.4
-Sabah,,2026,12,0,8,8,3.4
+Sabah,,2026,12,0,9,9,5.2
 Brunei,,2017,1,1,0,1,10.6
 Brunei,,2017,2,3,0,3,13.4
 Brunei,,2017,3,3,1,4,12.1
@@ -594,11 +594,11 @@ West Kalimantan,,2026,4,65,280,324,8.9
 West Kalimantan,,2026,5,31,250,278,9.1
 West Kalimantan,,2026,6,119,479,591,9.1
 West Kalimantan,,2026,7,837,4773,5399,13.4
-West Kalimantan,,2026,8,8267,31322,36223,14.3
-West Kalimantan,,2026,9,5818,18565,21464,11.2
+West Kalimantan,,2026,8,8268,31325,36227,14.3
+West Kalimantan,,2026,9,5818,18564,21463,11.2
 West Kalimantan,,2026,10,1753,6210,7068,13.8
 West Kalimantan,,2026,11,34,246,279,10.8
-West Kalimantan,,2026,12,0,45,45,6.9
+West Kalimantan,,2026,12,0,52,52,6.6
 Central Kalimantan,,2017,1,5,19,22,5.0
 Central Kalimantan,,2017,2,37,66,93,9.3
 Central Kalimantan,,2017,3,1,19,20,5.8
@@ -714,11 +714,11 @@ Central Kalimantan,,2026,4,36,183,217,10.1
 Central Kalimantan,,2026,5,7,98,105,4.5
 Central Kalimantan,,2026,6,29,234,262,6.5
 Central Kalimantan,,2026,7,329,1556,1778,8.4
-Central Kalimantan,,2026,8,5947,19549,22252,10.8
-Central Kalimantan,,2026,9,12590,39721,44653,11.2
+Central Kalimantan,,2026,8,5946,19545,22247,10.8
+Central Kalimantan,,2026,9,12590,39722,44654,11.2
 Central Kalimantan,,2026,10,9759,42177,45716,8.7
 Central Kalimantan,,2026,11,476,1996,2271,8.3
-Central Kalimantan,,2026,12,4,47,51,6.4
+Central Kalimantan,,2026,12,9,55,64,6.0
 South Kalimantan,,2017,1,0,8,8,3.0
 South Kalimantan,,2017,2,2,8,10,4.3
 South Kalimantan,,2017,3,1,29,30,2.7
@@ -834,11 +834,11 @@ South Kalimantan,,2026,4,5,145,149,3.1
 South Kalimantan,,2026,5,9,115,119,2.9
 South Kalimantan,,2026,6,37,233,260,3.7
 South Kalimantan,,2026,7,164,1047,1157,6.5
-South Kalimantan,,2026,8,1518,5990,6986,10.2
+South Kalimantan,,2026,8,1518,5991,6987,10.2
 South Kalimantan,,2026,9,1833,7781,8864,10.3
-South Kalimantan,,2026,10,1535,7934,8765,8.4
+South Kalimantan,,2026,10,1535,7933,8764,8.4
 South Kalimantan,,2026,11,69,359,419,6.9
-South Kalimantan,,2026,12,0,54,54,6.6
+South Kalimantan,,2026,12,1,55,56,6.5
 East Kalimantan,,2017,1,4,41,44,2.9
 East Kalimantan,,2017,2,7,85,91,4.3
 East Kalimantan,,2017,3,5,100,105,3.5
@@ -956,9 +956,9 @@ East Kalimantan,,2026,6,90,722,794,6.8
 East Kalimantan,,2026,7,292,1204,1442,7.2
 East Kalimantan,,2026,8,2139,8117,9498,10.5
 East Kalimantan,,2026,9,2908,10497,12305,9.6
-East Kalimantan,,2026,10,1955,9150,10412,8.4
+East Kalimantan,,2026,10,1955,9151,10413,8.4
 East Kalimantan,,2026,11,649,1858,2365,9.4
-East Kalimantan,,2026,12,21,304,323,9.3
+East Kalimantan,,2026,12,40,346,377,9.1
 North Kalimantan,,2017,1,1,12,12,3.8
 North Kalimantan,,2017,2,2,18,19,8.6
 North Kalimantan,,2017,3,2,6,8,7.3
@@ -1075,10 +1075,10 @@ North Kalimantan,,2026,5,39,145,182,9.8
 North Kalimantan,,2026,6,19,112,128,6.9
 North Kalimantan,,2026,7,16,79,89,7.5
 North Kalimantan,,2026,8,184,1831,1946,13.0
-North Kalimantan,,2026,9,146,1007,1098,12.2
+North Kalimantan,,2026,9,146,1006,1097,12.2
 North Kalimantan,,2026,10,34,306,334,10.8
 North Kalimantan,,2026,11,48,86,127,8.3
-North Kalimantan,,2026,12,3,25,28,5.7
+North Kalimantan,,2026,12,5,26,31,5.8
 Sarawak,Kuching,2017,1,0,0,0,
 Sarawak,Kuching,2017,2,0,0,0,
 Sarawak,Kuching,2017,3,0,1,1,3.6
@@ -1558,7 +1558,7 @@ Sarawak,Bintulu,2026,8,55,131,162,28.6
 Sarawak,Bintulu,2026,9,6,41,45,8.2
 Sarawak,Bintulu,2026,10,6,18,24,13.5
 Sarawak,Bintulu,2026,11,8,7,15,56.1
-Sarawak,Bintulu,2026,12,0,3,3,4.0
+Sarawak,Bintulu,2026,12,0,5,5,6.4
 Sarawak,Mukah,2017,1,0,1,1,2.9
 Sarawak,Mukah,2017,2,0,0,0,
 Sarawak,Mukah,2017,3,1,0,1,23.4
@@ -2035,7 +2035,7 @@ Sabah,Tawau,2026,5,0,10,10,2.7
 Sabah,Tawau,2026,6,1,3,4,15.7
 Sabah,Tawau,2026,7,0,0,0,
 Sabah,Tawau,2026,8,0,1,1,2.7
-Sabah,Tawau,2026,9,0,2,2,5.7
+Sabah,Tawau,2026,9,0,3,3,6.7
 Sabah,Tawau,2026,10,1,3,4,2.9
 Sabah,Tawau,2026,11,0,2,2,0.7
 Sabah,Tawau,2026,12,0,0,0,
@@ -2389,16 +2389,16 @@ West Kalimantan,Ketapang,2025,11,0,35,35,8.2
 West Kalimantan,Ketapang,2025,12,0,9,9,7.6
 West Kalimantan,Ketapang,2026,1,22,117,136,8.0
 West Kalimantan,Ketapang,2026,2,22,115,129,10.2
-West Kalimantan,Ketapang,2026,3,72,426,471,11.2
+West Kalimantan,Ketapang,2026,3,72,427,472,11.2
 West Kalimantan,Ketapang,2026,4,9,32,41,8.3
 West Kalimantan,Ketapang,2026,5,3,48,51,6.2
 West Kalimantan,Ketapang,2026,6,44,131,171,9.7
 West Kalimantan,Ketapang,2026,7,226,1085,1255,11.4
-West Kalimantan,Ketapang,2026,8,3163,10161,11576,13.7
-West Kalimantan,Ketapang,2026,9,3640,11987,13637,11.4
+West Kalimantan,Ketapang,2026,8,3164,10164,11580,13.7
+West Kalimantan,Ketapang,2026,9,3640,11986,13636,11.4
 West Kalimantan,Ketapang,2026,10,1579,5487,6191,14.3
 West Kalimantan,Ketapang,2026,11,21,186,207,11.1
-West Kalimantan,Ketapang,2026,12,0,12,12,8.5
+West Kalimantan,Ketapang,2026,12,0,13,13,8.9
 Central Kalimantan,Palangka Raya,2017,1,0,1,1,5.9
 Central Kalimantan,Palangka Raya,2017,2,5,3,5,10.6
 Central Kalimantan,Palangka Raya,2017,3,0,0,0,
@@ -2515,8 +2515,8 @@ Central Kalimantan,Palangka Raya,2026,5,0,2,2,5.4
 Central Kalimantan,Palangka Raya,2026,6,0,5,5,1.6
 Central Kalimantan,Palangka Raya,2026,7,4,43,45,3.4
 Central Kalimantan,Palangka Raya,2026,8,480,1693,1835,7.8
-Central Kalimantan,Palangka Raya,2026,9,721,3021,3219,6.5
-Central Kalimantan,Palangka Raya,2026,10,501,2261,2443,6.0
+Central Kalimantan,Palangka Raya,2026,9,721,3022,3220,6.5
+Central Kalimantan,Palangka Raya,2026,10,501,2260,2442,6.0
 Central Kalimantan,Palangka Raya,2026,11,7,14,18,5.4
 Central Kalimantan,Palangka Raya,2026,12,0,2,2,1.4
 Central Kalimantan,Pulang Pisau,2017,1,0,0,0,
@@ -2634,9 +2634,9 @@ Central Kalimantan,Pulang Pisau,2026,4,0,7,7,1.7
 Central Kalimantan,Pulang Pisau,2026,5,0,4,4,3.8
 Central Kalimantan,Pulang Pisau,2026,6,0,8,8,1.9
 Central Kalimantan,Pulang Pisau,2026,7,72,147,180,11.6
-Central Kalimantan,Pulang Pisau,2026,8,443,1528,1708,9.9
-Central Kalimantan,Pulang Pisau,2026,9,2798,7330,8089,12.9
-Central Kalimantan,Pulang Pisau,2026,10,1563,6672,7173,8.2
+Central Kalimantan,Pulang Pisau,2026,8,443,1529,1709,9.9
+Central Kalimantan,Pulang Pisau,2026,9,2798,7331,8090,12.9
+Central Kalimantan,Pulang Pisau,2026,10,1563,6673,7174,8.2
 Central Kalimantan,Pulang Pisau,2026,11,52,120,135,10.1
 Central Kalimantan,Pulang Pisau,2026,12,0,3,3,5.9
 South Kalimantan,Banjarmasin,2017,1,0,0,0,
@@ -2878,7 +2878,7 @@ East Kalimantan,Samarinda,2026,8,5,31,36,7.5
 East Kalimantan,Samarinda,2026,9,32,87,110,9.0
 East Kalimantan,Samarinda,2026,10,22,83,98,10.1
 East Kalimantan,Samarinda,2026,11,9,19,26,13.4
-East Kalimantan,Samarinda,2026,12,0,1,1,1.1
+East Kalimantan,Samarinda,2026,12,0,2,2,1.2
 East Kalimantan,Balikpapan,2017,1,0,0,0,
 East Kalimantan,Balikpapan,2017,2,0,2,2,7.7
 East Kalimantan,Balikpapan,2017,3,0,0,0,
