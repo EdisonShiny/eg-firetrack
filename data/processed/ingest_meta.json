@@ -1,8 +1,8 @@
 {
   "is_sample": false,
-  "built_at": "2026-12-19T00:58:03Z",
-  "data_through_utc": "2026-12-18 20:06:00",
-  "rows": 1740706,
+  "built_at": "2026-12-20T00:16:50Z",
+  "data_through_utc": "2026-12-19 18:23:00",
+  "rows": 1740739,
   "rows_per_year_sensor": {
     "2017": {
       "MODIS": 4492,
@@ -42,7 +42,7 @@
     },
     "2026": {
       "MODIS": 72477,
-      "VIIRS": 634844
+      "VIIRS": 634877
     }
   },
   "satellites": [
@@ -71,6 +71,7 @@
     "data\\raw\\firms\\api\\fire_nrt_VIIRS_NOAA20_NRT_20261109T1221.csv",
     "data\\raw\\firms\\api\\fire_nrt_VIIRS_NOAA20_NRT_20261109T1233.csv",
     "data\\raw\\firms\\api\\fire_nrt_VIIRS_NOAA20_NRT_20261109T1413.csv",
+    "FIRMS API",
     "FIRMS API",
     "FIRMS API",
     "FIRMS API",
