@@ -1,11 +1,11 @@
 {
-  "api_last_attempt": "2027-01-01T02:19:09Z",
+  "api_last_attempt": "2027-01-02T02:19:47Z",
   "api_ok": true,
-  "api_last_success": "2027-01-01T02:19:09Z",
+  "api_last_success": "2027-01-02T02:19:47Z",
   "api_rows_by_source": {
-    "VIIRS_NOAA20_NRT": 28,
+    "VIIRS_NOAA20_NRT": 15,
     "VIIRS_SNPP_NRT": 0,
-    "MODIS_NRT": 4
+    "MODIS_NRT": 0
   },
   "api_error": null
 }
